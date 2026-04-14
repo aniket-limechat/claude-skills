@@ -16,8 +16,10 @@ A collection of Claude Cowork skills organized by domain. These skills extend Cl
 - [Cowork Plugin Management](#cowork-plugin-management)
 - [Enterprise Search](#enterprise-search)
 - [Marketing](#marketing)
+- [Onboarding Ops](#onboarding-ops)
 - [Productivity](#productivity)
 - [Sales](#sales)
+- [TLDV](#tldv)
 - [Slack by Salesforce](#slack-by-salesforce)
 - [WhatsApp (WAHA)](#whatsapp-waha)
 
@@ -577,6 +579,58 @@ WhatsApp daily digest via WAHA — reads all personal DMs and group chats from t
 
 ---
 
+## Onboarding Ops
+
+Skills for managing enterprise customer onboarding — tracking account status, drafting MoMs, surfacing call intel, and notifying the team.
+
+#### `onboarding-tracker-updater`
+Reads the Enterprise Onboarding & Account Tracker spreadsheet and updates it with the latest status, milestones, and blockers for each active onboarding account.
+
+**Trigger:** "update the onboarding tracker", "sync onboarding status", "refresh the tracker", "mark [account] as [status]"
+
+---
+
+#### `onboarding-daily-run`
+Daily onboarding ops run — scans all active accounts, surfaces blockers and at-risk accounts, checks for overdue tasks, and posts a structured digest to the relevant Slack channel.
+
+**Trigger:** "run the onboarding daily check", "onboarding status update", "what's at risk in onboarding", "daily onboarding run"
+
+---
+
+#### `onboarding-mom-drafter`
+Drafts a Minutes of Meeting (MoM) document after an onboarding call — structured with attendees, decisions made, action items with owners, and next meeting date.
+
+**Trigger:** "draft the MoM for [account]", "write up the onboarding call notes", "create MoM after call", "onboarding call summary for [customer]"
+
+---
+
+#### `onboarding-slack-notifier`
+Sends structured Slack notifications for onboarding milestones, blockers, and escalations to the relevant channels — go-live alerts, blocker pings, and weekly health summaries.
+
+**Trigger:** "notify the team about [account] go-live", "post onboarding update to Slack", "send blocker alert for [customer]", "post weekly onboarding health"
+
+---
+
+#### `onboarding-call-intel`
+Extracts structured intelligence from onboarding calls — technical blockers, customer sentiment, action items, scope changes, and escalation signals. Feeds directly into the tracker and MoM.
+
+**Trigger:** "pull intel from the [account] onboarding call", "what came up in the [customer] call", "extract action items from onboarding call", "analyse the onboarding call for [account]"
+
+---
+
+## TLDV
+
+Skills for extracting and distributing call intelligence from TLDV meeting recordings.
+
+#### `tldv-call-summary`
+Daily TLDV call intelligence digest. Fetches all external meetings from the previous day via the TLDV API, classifies them into Sales and Implementation tracks, extracts structured intelligence (pain points, objections, blockers, sentiment, action items), and posts a clean digest to `#aniket-daily-digest` on Slack. Runs every morning at 7:45am IST.
+
+**Trigger:** "what happened on calls yesterday", "summarise my sales calls", "any blockers from implementation calls", "check TLDV", "run the call summary", "how did the team do on calls"
+
+**Output format:** Slack post with Sales Calls (deal stage, risk signal, competitors, next steps) and Implementation Calls (status, blockers, customer sentiment, escalation risk) sections, followed by cross-call patterns and flags.
+
+---
+
 ## Repository Structure
 
 ```
@@ -587,9 +641,11 @@ Skills/
 ├── cowork-plugin-management/  # Plugin creation and customization
 ├── enterprise-search/      # Cross-source search and synthesis
 ├── marketing/              # Campaign, content, SEO, and brand skills
+├── onboarding-skills/      # Enterprise customer onboarding ops
 ├── productivity/           # Task management and working memory
 ├── sales/                  # Full sales workflow skills
 ├── slack-by-salesforce/    # Slack messaging and search
+├── tldv/                   # TLDV call intelligence and digests
 └── waha-whatsapp/          # WhatsApp via WAHA self-hosted API
 ```
 
