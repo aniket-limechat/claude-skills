@@ -15,6 +15,7 @@ A collection of Claude Cowork skills organized by domain. These skills extend Cl
 - [Common Room](#common-room)
 - [Cowork Plugin Management](#cowork-plugin-management)
 - [Enterprise Search](#enterprise-search)
+- [Google Workspace Setup](#google-workspace-setup)
 - [Marketing](#marketing)
 - [Onboarding Ops](#onboarding-ops)
 - [Productivity](#productivity)
@@ -387,6 +388,23 @@ Generates a daily or weekly digest of activity across all connected sources — 
 
 ---
 
+## Google Workspace Setup
+
+Skills for connecting Google Workspace services (Sheets, Gmail, Drive, Calendar) to Claude.
+
+#### `gws-setup`
+Installs and configures the Google Workspace CLI (`gws`) and wires it up as a working MCP server so Claude can read and write Google Sheets, Gmail, Drive, and other Workspace services directly. Claude handles the entire setup autonomously — the user only needs to click Allow in a browser popup and restart Claude at the end. No terminal, no code pasting.
+
+**What gets set up:**
+- `gws` CLI installed on the user's Mac
+- Google account authenticated and authorised for selected services
+- A local MCP server (`~/gws-sheets-mcp/`) registered with Claude
+- 4 tools available: read a sheet, write to cells, append rows, list tabs
+
+**Trigger:** "set up gws", "connect my Google account to Claude", "I want Claude to read my sheets", "install the Google Workspace MCP", "how do I use Google Sheets with Claude", "get gws working", "connect my Google Drive", "I want Claude to access Gmail"
+
+---
+
 ## Marketing
 
 Skills for marketing planning, content creation, and performance analysis.
@@ -640,6 +658,7 @@ Skills/
 ├── common-room/            # Common Room account intelligence
 ├── cowork-plugin-management/  # Plugin creation and customization
 ├── enterprise-search/      # Cross-source search and synthesis
+├── gws-setup/              # Google Workspace CLI install and MCP wiring
 ├── marketing/              # Campaign, content, SEO, and brand skills
 ├── onboarding-skills/      # Enterprise customer onboarding ops
 ├── productivity/           # Task management and working memory
