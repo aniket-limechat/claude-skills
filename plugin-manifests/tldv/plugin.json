@@ -1,0 +1,6 @@
+{
+  "name": "tldv",
+  "version": "1.0.0",
+  "display_name": "TLDV Call Intelligence Skills",
+  "description": "Extract and distribute call intelligence from TLDV meeting recordings. Daily digests classified by Sales and Implementation tracks, plus guided TLDV MCP setup."
+}

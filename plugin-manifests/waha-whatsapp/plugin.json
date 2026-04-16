@@ -1,0 +1,6 @@
+{
+  "name": "waha-whatsapp",
+  "version": "1.0.0",
+  "display_name": "WhatsApp (WAHA) Skills",
+  "description": "WhatsApp automation via self-hosted WAHA API — guided Docker setup, send messages to any contact, and daily digest of DMs and group chats with Slack posting."
+}

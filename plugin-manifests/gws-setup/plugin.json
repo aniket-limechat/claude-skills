@@ -1,0 +1,6 @@
+{
+  "name": "gws-setup",
+  "version": "1.0.0",
+  "display_name": "Google Workspace Setup Skill",
+  "description": "Install and configure the Google Workspace CLI (gws) as a local MCP server so Claude can read and write Google Sheets, Gmail, Drive, and Calendar. Fully autonomous setup — no terminal or code pasting required."
+}

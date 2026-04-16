@@ -1,0 +1,6 @@
+{
+  "name": "cowork-plugin-management",
+  "version": "1.0.0",
+  "display_name": "Cowork Plugin Management Skills",
+  "description": "Create new Claude Cowork plugins from scratch and customize existing ones. Handles skill scaffolding, MCP connections, trigger optimization, and packaging into .plugin files."
+}

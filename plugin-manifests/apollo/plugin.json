@@ -1,0 +1,6 @@
+{
+  "name": "apollo",
+  "version": "1.0.0",
+  "display_name": "Apollo Prospecting Skills",
+  "description": "Apollo.io-powered lead enrichment and prospecting. Instant contact enrichment from a name, company, or LinkedIn URL. Full ICP-to-leads pipeline. Bulk sequence loading with deduplication."
+}

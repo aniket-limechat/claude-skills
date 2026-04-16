@@ -1,0 +1,6 @@
+{
+  "name": "enterprise-search",
+  "version": "1.0.0",
+  "display_name": "Enterprise Search Skills",
+  "description": "Search and synthesize information across all connected sources — Slack, email, Notion, Drive, and more. Includes cross-source search, daily/weekly digests, and intelligent query decomposition."
+}

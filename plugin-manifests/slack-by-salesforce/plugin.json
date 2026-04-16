@@ -1,0 +1,6 @@
+{
+  "name": "slack-by-salesforce",
+  "version": "1.0.0",
+  "display_name": "Slack by Salesforce Skills",
+  "description": "Slack productivity skills — composing well-formatted messages with mrkdwn, searching channels and messages, channel digests, standup generation, and announcement drafting."
+}

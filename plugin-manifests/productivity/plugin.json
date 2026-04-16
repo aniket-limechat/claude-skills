@@ -1,0 +1,6 @@
+{
+  "name": "productivity",
+  "version": "1.0.0",
+  "display_name": "Productivity Skills",
+  "description": "Personal task management and working memory system. Tracks tasks in TASKS.md, decodes internal shorthand and acronyms via CLAUDE.md, and syncs assignments from project trackers."
+}
