@@ -141,10 +141,17 @@ Audits the quality of an existing LimeChat Bot Builder flow — structural, sche
 
 ---
 
-#### `bot-test-runner`
-Live bot testing skill for LimeChat widget bots. Full flow: scope collection → test case generation → live API execution → LLM evaluation → saved report.
+#### `bot-scoping`
+Takes inputs about a GenAI bot project (BRD, TLDV recording, API docs, knowledge base) and produces two outputs: a Whimsical architecture diagram showing the full 4-level agent hierarchy (Bot Brain → Agents → Tasks → Flows), and a comprehensive PRD Word document covering all functional cases, API integrations, edge cases, and UX requirements.
 
-**Trigger:** "test the bot", "run bot tests", "QA this bot", "test the ABSLI bot", "run test cases on the widget"
+**Trigger:** "scope a bot", "create a bot PRD", "design an AI agent", "build a chatbot spec", "define bot architecture", "turn this BRD into a bot design", "scope this use case"
+
+---
+
+#### `bot-test-runner`
+Live bot testing skill for LimeChat widget bots. Full flow: scope collection → context ingestion (BRD, Whimsical flow, KB, API docs) → 3-layer test generation (BRD compliance + process flow + scenarios) → live API execution → KB-grounded evaluation → multi-section structured report. Generates tests for flows that can't be executed (OTP, payment, WhatsApp) and marks them as SKIPPED with retest instructions.
+
+**Trigger:** "test the bot", "run bot tests", "QA this bot", "test the ABSLI bot", "run test cases on the widget", "run a bot audit"
 
 ---
 
